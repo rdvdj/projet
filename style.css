@@ -53,11 +53,36 @@ a {
   border: 1px solid var(--couleur-bordure);
   border-radius: var(--arrondi);
   padding: var(--espace);
+  color: #ffffff;
 }
 
+.color-accent {
+  color: var(--couleur-accent)  ;
+}
+.color-fond {
+  background-color: var(--couleur-fond);
+}
 /* === Page Accueil (joueur 1) === */
+.fond-deb {
+  background: var(--couleur-carte);
+}
 
 
+.presentation {
+  padding: var(--espace);
+  margin-bottom: 35px;
+  padding-left: 10px;
+}
+
+.date {
+  display: flex;
+  align-items:baseline;
+}
+
+#pres {
+  color: var(--couleur-accent);
+  font-family: var(--police-texte);
+}
 /* === Page Jeux (joueur 2) === */
 
 /* === Page Inscription (joueur 3) === */

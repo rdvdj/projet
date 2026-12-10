@@ -3,18 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Acceuil</title>
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
       rel="stylesheet"
       integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
       crossorigin="anonymous"
     />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <head>
-      <nav class="navbar navbar-expand-lg bg-dark">
+    <header>
+      <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
         <div class="container">
           <a class="navbar-brand" href="#">Nom du concours</a>
           <button
@@ -28,22 +28,120 @@
           >
             <span class="navbar-toggler-icon"></span>
           </button>
-          <div class="collapse navbar-collapse col-6" id="navbarNav">
-            <ul class="navbar-nav">
+          <div class="collapse navbar-collapse color-white" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                <a
+                  class="nav-link active texte-white"
+                  aria-current="page"
+                  href="#"
+                  >Acceuil</a
+                >
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">Features</a>
+                <a class="nav-link a" href="#">Jeux et planning</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">Pricing</a>
+                <a class="nav-link a" href="#">Inscription</a>
+              </li>
+              <li class="nav-item">
+                <a class="bouton nav-link" href="#">S'inscrire</a>
               </li>
             </ul>
           </div>
         </div>
       </nav>
-    </head>
+    </header>
+
+    <main>
+      <div class="fond-deb">
+        <div class="presentation container">
+          <p id="pres">Tournoi E-sport 2E ÉDITION</p>
+          <h1>Nom du Tournoi</h1>
+          <p>
+            Deux jours de competition, 32 équipes et 4 jeux. Viens défendre les
+            couleurs de ton équipe.
+          </p>
+          <div class="date">
+            <p>
+              <span class="color-accent col-4">Date : </span>[samedie XX et
+              dimanche XX mois 2027]
+            </p>
+            <p><span class="color-accent col-4">Lieu : </span>[salle, ville]</p>
+          </div>
+          <div>
+            <a class="bouton" href="#">S'inscrire au tournoi</a>
+            <a class="btn btn-outline-secondary" href="#">Voir les jeux</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="color-fond">
+        <div class="container">
+          <div class="row justify-content-center g-4">
+            <div class="d-flex justify-content-between align-items-center py-4">
+              <h3>Derniers Arrivages</h3>
+              <a href="#" class="btn btn-outline-primary"
+                >Tout le stock <i class="bi bi-arrow-right-short"></i
+              ></a>
+            </div>
+            <div class="col-auto">
+              <div class="card shadow carte" style="width: 18rem">
+                <div class="position-relative">
+                  <img
+                    src="https://placehold.co/600x400?text=les jeux"
+                    class="card-img-top"
+                    alt="image-test"
+                  />
+                </div>
+
+                <div class="card-body">
+                  <h5 class="card-title">Les jeux</h5>
+                  <p class="card-text">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Quibusdam, ipsam.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-auto">
+              <div class="card shadow carte" style="width: 18rem">
+                <img
+                  src="https://placehold.co/600x400?text=les lost"
+                  class="card-img-top"
+                  alt="image-test"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">les jeux</h5>
+                  <p class="card-text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Rerum, dolorum.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-auto">
+              <div class="card shadow carte" style="width: 18rem">
+                <div class="position-relative">
+                  <img
+                    src="https://placehold.co/600x400?text=l'ambiance"
+                    class="card-img-top"
+                    alt="image-test"
+                  />
+                </div>
+                <div class="card-body">
+                  <h5 class="card-title">Ambiance</h5>
+                  <p class="card-text">
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    Veritatis, pariatur.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
 
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"

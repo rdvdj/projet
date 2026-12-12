@@ -38,6 +38,10 @@ a {
   color: var(--couleur-accent);
 }
 
+.mon-element {
+  border-bottom: 2px solid var(--couleur-principale);
+}
+
 .bouton {
   display: inline-block;
   background: var(--couleur-principale);
@@ -48,6 +52,23 @@ a {
   font-weight: 600;
 }
 
+.bouton-secondaire {
+  display: inline-block;
+  color: #ffffff;
+  border-radius: var(--arrondi);
+  text-decoration: none;
+  border: 2px solid var(--couleur-bordure);
+  padding: 12px 24px;
+}
+
+.dot {
+  display: inline-block;
+  padding: 7px 24px;
+  border-radius: 5px;
+  border: 2px var(--couleur-bordure);
+  border-style: dotted;
+}
+
 .carte {
   background: var(--couleur-carte);
   border: 1px solid var(--couleur-bordure);
@@ -56,32 +77,74 @@ a {
   color: #ffffff;
 }
 
+.texte-doux {
+  color: var(--couleur-texte-doux);
+}
+
+.color-principale {
+  color: var(--couleur-principale);
+}
+
 .color-accent {
-  color: var(--couleur-accent)  ;
+  color: var(--couleur-accent);
 }
 .color-fond {
   background-color: var(--couleur-fond);
 }
 /* === Page Accueil (joueur 1) === */
+
+#navbar-a {
+  width: 109px;
+  text-align: center;
+}
+
+.grand {
+  font-size: 3rem;
+}
+
+.moyen {
+  font-size: 2rem;
+}
+
 .fond-deb {
   background: var(--couleur-carte);
 }
 
-
 .presentation {
   padding: var(--espace);
   margin-bottom: 35px;
-  padding-left: 10px;
 }
 
 .date {
   display: flex;
-  align-items:baseline;
+  align-items: baseline;
 }
 
 #pres {
   color: var(--couleur-accent);
   font-family: var(--police-texte);
+}
+
+.cubes {
+  display: flex;
+  justify-content: center;
+  gap: var(--espace);
+  flex-wrap: wrap;
+}
+.cube {
+  width: 180px;
+  padding-bottom: 12px;
+  padding-top: 12px;
+}
+
+.footer {
+  border-top: 2px solid var(--couleur-bordure);
+  background-color: #0a0b16;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
 }
 /* === Page Jeux (joueur 2) === */
 

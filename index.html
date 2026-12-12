@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,7 +14,8 @@
   </head>
   <body>
     <header>
-      <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+      <!------------------- NAVBAR ---------------->
+      <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
         <div class="container">
           <a class="navbar-brand" href="#">Nom du concours</a>
           <button
@@ -32,7 +33,7 @@
             <ul class="navbar-nav ms-auto">
               <li class="nav-item">
                 <a
-                  class="nav-link active texte-white"
+                  class="nav-link active texte-white mon-element"
                   aria-current="page"
                   href="#"
                   >Acceuil</a
@@ -44,8 +45,8 @@
               <li class="nav-item">
                 <a class="nav-link a" href="#">Inscription</a>
               </li>
-              <li class="nav-item">
-                <a class="bouton nav-link" href="#">S'inscrire</a>
+              <li class="nav-item mx-2">
+                <a id="navbar-a" class="bouton nav-link" href="#">S'inscrire</a>
               </li>
             </ul>
           </div>
@@ -54,46 +55,48 @@
     </header>
 
     <main>
+      <!------------------- PRÉSENTATION ------------------>
       <div class="fond-deb">
         <div class="presentation container">
-          <p id="pres">Tournoi E-sport 2E ÉDITION</p>
-          <h1>Nom du Tournoi</h1>
-          <p>
-            Deux jours de competition, 32 équipes et 4 jeux. Viens défendre les
-            couleurs de ton équipe.
-          </p>
-          <div class="date">
+          <div class="">
+            <p id="pres">Tournoi E-sport 2E ÉDITION</p>
+            <h1>Nom du Tournoi</h1>
             <p>
-              <span class="color-accent col-4">Date : </span>[samedie XX et
-              dimanche XX mois 2027]
+              Deux jours de competition, 32 équipes et 4 jeux. Viens défendre
+              les couleurs de ton équipe.
             </p>
-            <p><span class="color-accent col-4">Lieu : </span>[salle, ville]</p>
-          </div>
-          <div>
-            <a class="bouton" href="#">S'inscrire au tournoi</a>
-            <a class="btn btn-outline-secondary" href="#">Voir les jeux</a>
+            <div class="date">
+              <div class="pe-4">
+                <p>
+                  <span class="color-accent">Date : </span>[samedi XX et
+                  dimanche XX mois 2027]
+                </p>
+              </div>
+              <div>
+                <p><span class="color-accent">Lieu : </span>[salle, ville]</p>
+              </div>
+            </div>
+            <div>
+              <a class="bouton" href="#">S'inscrire au tournoi</a>
+              <a class="bouton-secondaire" href="#">Voir les jeux</a>
+            </div>
           </div>
         </div>
       </div>
-
+      <!---------------------- LES CARTES ---------------->
       <div class="color-fond">
         <div class="container">
           <div class="row justify-content-center g-4">
-            <div class="d-flex justify-content-between align-items-center py-4">
-              <h3>Derniers Arrivages</h3>
-              <a href="#" class="btn btn-outline-primary"
-                >Tout le stock <i class="bi bi-arrow-right-short"></i
-              ></a>
+            <div class="py-4">
+              <h2>Le tournoi</h2>
             </div>
-            <div class="col-auto">
-              <div class="card shadow carte" style="width: 18rem">
-                <div class="position-relative">
-                  <img
-                    src="https://placehold.co/600x400?text=les jeux"
-                    class="card-img-top"
-                    alt="image-test"
-                  />
-                </div>
+            <div class="col-md-4 mb-5">
+              <div class="card carte h-100">
+                <img
+                  src="https://placehold.co/200x100/262a45/FFF?text=Jeux"
+                  class="card-img-top rounded"
+                  alt="image-jeux"
+                />
 
                 <div class="card-body">
                   <h5 class="card-title">Les jeux</h5>
@@ -104,15 +107,15 @@
                 </div>
               </div>
             </div>
-            <div class="col-auto">
-              <div class="card shadow carte" style="width: 18rem">
+            <div class="col-md-4 mb-5">
+              <div class="card carte h-100">
                 <img
-                  src="https://placehold.co/600x400?text=les lost"
-                  class="card-img-top"
-                  alt="image-test"
+                  src="https://placehold.co/200x100/262a45/FFF?text=Lots"
+                  class="card-img-top rounded"
+                  alt="image-lots"
                 />
                 <div class="card-body">
-                  <h5 class="card-title">les jeux</h5>
+                  <h5 class="card-title">Les lots</h5>
                   <p class="card-text">
                     Lorem ipsum dolor sit amet consectetur adipisicing elit.
                     Rerum, dolorum.
@@ -120,15 +123,14 @@
                 </div>
               </div>
             </div>
-            <div class="col-auto">
-              <div class="card shadow carte" style="width: 18rem">
-                <div class="position-relative">
-                  <img
-                    src="https://placehold.co/600x400?text=l'ambiance"
-                    class="card-img-top"
-                    alt="image-test"
-                  />
-                </div>
+            <div class="col-md-4 mb-5">
+              <div class="card carte h-100">
+                <img
+                  src="https://placehold.co/200x100/262a45/FFF?text=Ambiance"
+                  class="card-img-top rounded"
+                  alt="image-ambiance"
+                />
+
                 <div class="card-body">
                   <h5 class="card-title">Ambiance</h5>
                   <p class="card-text">
@@ -141,8 +143,73 @@
           </div>
         </div>
       </div>
-    </main>
 
+      <div class="fond-deb text-light my-5 py-5 mb-3">
+        <div class="container">
+          <div class="row text-center g-4">
+            <div class="col-12 col-md-4">
+              <h2 class="fw-bold color-accent grand">32</h2>
+              <p>Équipes</p>
+            </div>
+            <div class="col-12 col-md-4">
+              <h2 class="fw-bold color-accent grand">4</h2>
+              <p>Jeux</p>
+            </div>
+            <div class="col-12 col-md-4">
+              <h2 class="fw-bold color-accent grand">2</h2>
+              <p>Jours de compétition</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="text-center">
+          <p class="dot">BONUS : COMPTE À REBOURS</p>
+          <h2 class="my-4">Le tournoi commence dans</h2>
+        </div>
+        <div class="cubes text-center">
+          <div class="fw-bold rounded-4 fond-deb cube">
+            <p class="grand">12</p>
+            <h5 class="texte-doux">Jours</h5>
+          </div>
+
+          <div class="fw-bold rounded-4 fond-deb cube">
+            <p class="grand">08</p>
+            <h5 class="texte-doux">heures</h5>
+          </div>
+
+          <div class="fw-bold rounded-4 fond-deb cube">
+            <p class="grand">45</p>
+            <h5 class="texte-doux">minutes</h5>
+          </div>
+
+          <div class="fw-bold rounded-4 fond-deb cube">
+            <p class="grand">20</p>
+            <h5 class="texte-doux">secondes</h5>
+          </div>
+        </div>
+        <div class="text-center my-3">
+          <a class="bouton" href="#">Inscrire mon équipe</a>
+        </div>
+      </div>
+    </main>
+    <footer class="footer py-4">
+      <div>
+        <div class="container">
+          <div class="foot my-3">
+            <div>
+              <p>2027 [NOM DU TOURNOI]-Projet BTS SIO</p>
+            </div>
+            <div class="d-flex gap-4">
+              <a class="text-light" href="#">Acceuil</a>
+              <a class="text-light" href="#">Jeux et planning</a>
+              <a class="text-light" href="#">Inscription</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"

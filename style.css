@@ -1,1 +1,151 @@
+/* === Code commun du tournoi : à coller dans css/style.css === */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap");
 
+:root {
+  /* Couleurs */
+  --couleur-fond: #0e1020;
+  --couleur-carte: #171a2e;
+  --couleur-bordure: #262a45;
+  --couleur-texte: #f2f3f8;
+  --couleur-texte-doux: #a7abc4;
+  --couleur-principale: #6d5bff;
+  --couleur-accent: #2ee6d6;
+
+  /* Polices */
+  --police-titres: "Space Grotesk", sans-serif;
+  --police-texte: "Inter", sans-serif;
+
+  /* Formes */
+  --arrondi: 12px;
+  --espace: 24px;
+}
+
+body {
+  margin: 0;
+  background: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-family: var(--police-texte);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--police-titres);
+}
+
+a {
+  color: var(--couleur-accent);
+}
+
+.mon-element {
+  border-bottom: 2px solid var(--couleur-principale);
+}
+
+.bouton {
+  display: inline-block;
+  background: var(--couleur-principale);
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: var(--arrondi);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.bouton-secondaire {
+  display: inline-block;
+  color: #ffffff;
+  border-radius: var(--arrondi);
+  text-decoration: none;
+  border: 2px solid var(--couleur-bordure);
+  padding: 12px 24px;
+}
+
+.dot {
+  display: inline-block;
+  padding: 7px 24px;
+  border-radius: 5px;
+  border: 2px var(--couleur-bordure);
+  border-style: dotted;
+}
+
+.carte {
+  background: var(--couleur-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--arrondi);
+  padding: var(--espace);
+  color: #ffffff;
+}
+
+.texte-doux {
+  color: var(--couleur-texte-doux);
+}
+
+.color-principale {
+  color: var(--couleur-principale);
+}
+
+.color-accent {
+  color: var(--couleur-accent);
+}
+.color-fond {
+  background-color: var(--couleur-fond);
+}
+/* === Page Accueil (joueur 1) === */
+
+#navbar-a {
+  width: 109px;
+  text-align: center;
+}
+
+.grand {
+  font-size: 3rem;
+}
+
+.moyen {
+  font-size: 2rem;
+}
+
+.fond-deb {
+  background: var(--couleur-carte);
+}
+
+.presentation {
+  padding: var(--espace);
+  margin-bottom: 35px;
+}
+
+.date {
+  display: flex;
+  align-items: baseline;
+}
+
+#pres {
+  color: var(--couleur-accent);
+  font-family: var(--police-texte);
+}
+
+.cubes {
+  display: flex;
+  justify-content: center;
+  gap: var(--espace);
+  flex-wrap: wrap;
+}
+.cube {
+  width: 180px;
+  padding-bottom: 12px;
+  padding-top: 12px;
+}
+
+.footer {
+  border-top: 2px solid var(--couleur-bordure);
+  background-color: #0a0b16;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+}
+/* === Page Jeux (joueur 2) === */
+
+/* === Page Inscription (joueur 3) === */

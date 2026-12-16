@@ -148,4 +148,80 @@ a {
 }
 /* === Page Jeux (joueur 2) === */
 
+.fond-badge {
+  display: inline-block;
+  background-color: var(--couleur-bordure);
+}
+.fond-vert {
+  display: inline-block;
+  background-color: #0f3c3e;
+}
+.table-claire {
+  --bs-table-bg: var(--couleur-bordure);
+  --bs-table-color: var(--couleur-texte);
+}
+.table-planning {
+  --bs-table-bg: var(--couleur-fond);
+  --bs-table-color: var(--couleur-texte-doux);
+}
+
+.border {
+  --bs-border-color: var(--couleur-bordure);
+}
+
+.table-accent {
+  --bs-table-color: var(--couleur-accent);
+}
+
+.lots {
+  background-color: var(--couleur-bordure);
+  border-radius: var(--arrondi);
+  display: flex;
+  align-items: center;
+  gap: var(--espace);
+  padding: 15px;
+}
+
+.rang {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.color-gold {
+  color: #ffd700;
+}
+.color-silver {
+  color: #c0c0c0;
+}
+.color-bronze {
+  color: #cd7f32;
+}
+.round-title {
+  color: var(--couleur-texte-doux);
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.match-card {
+  background-color: var(--couleur-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--arrondi);
+  padding: 14px 18px;
+}
+
+.match-final {
+  background-color: var(--couleur-bordure);
+  border: 1px solid var(--couleur-principale);
+}
+
+.team-top {
+  color: var(--couleur-texte);
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.team-bottom {
+  color: var(--couleur-texte-doux);
+  font-size: 0.9rem;
+}
 /* === Page Inscription (joueur 3) === */
